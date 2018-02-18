@@ -1,1 +1,4 @@
-Welcome to the VirtualCompanion wiki!
+Guide to help ease working together on the same project
+Post things like
+1. Guides/tutorials
+2. Unique issues you encountered (and how you fixed them)
