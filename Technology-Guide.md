@@ -9,3 +9,5 @@
 ## Documentation
 * https://docs.mongodb.com/manual/reference/mongo-shell/
   Quick reference guide to mongo shell commands
+* https://www.pubnub.com/blog/2015-01-05-websockets-vs-rest-api-understanding-the-difference/
+  Understand the difference between Websockets and REST
