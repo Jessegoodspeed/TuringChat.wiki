@@ -5,6 +5,8 @@
   Django Tutorial and setup guide
 * https://docs.mongodb.com/tutorials/
   MongoDB tutorials (Top 3 entries are install guides for Linux, OSX, and windows)
+* https://channels.readthedocs.io/en/latest/
+  Channels package to use websockets in django (socket.io not friendly with django)
 
 ## Documentation
 * https://docs.mongodb.com/manual/reference/mongo-shell/
