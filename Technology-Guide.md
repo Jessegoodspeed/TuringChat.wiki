@@ -13,3 +13,7 @@
   Quick reference guide to mongo shell commands
 * https://www.pubnub.com/blog/2015-01-05-websockets-vs-rest-api-understanding-the-difference/
   Understand the difference between Websockets and REST
+
+### Django
+*https://stackoverflow.com/questions/9262278/django-view-returning-json-without-using-template
+ Using Django to return json instead of rendering a template (to front-back end interfacing)
