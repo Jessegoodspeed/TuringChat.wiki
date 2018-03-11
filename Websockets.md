@@ -12,6 +12,17 @@ $(function () {
    //builds connection
    var socket = new ReconnectingWebSocket(ws_path);
 
+   socket.onmessage = function (message) {
+      var data = JSON.parse(message.data);
+      
+      if (data.error) {
+          alert(data.error);
+          return;
+      }
+   }
+
+
+
    //Heartbeat function sends a ping every 10 seconds to server
    setInterval(function() {
       socket.send(JSON.stringify("heartbeat"));
