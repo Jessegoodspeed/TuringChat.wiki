@@ -14,7 +14,7 @@ $(function () {
 
    //Heartbeat function sends a ping every 10 seconds to server
    setInterval(function() {
-      chatsock.send(JSON.stringify("heartbeat"));
+      socket.send(JSON.stringify("heartbeat"));
    }, 10000);
 
 ```
