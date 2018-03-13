@@ -3,7 +3,7 @@
 
 [How to implement Token Authentication in Django](https://chrisbartos.com/articles/how-to-implement-token-authentication-with-django-rest-framework/)
 
-The front end requests to API should include the token in their HTTP headers:
+When the user is logged in, the front end requests to the backend should include the token in their HTTP headers:
 ```
 Authorization: Token YWxhZGRpbjpvcGVuc2VzYW1l
 ```
